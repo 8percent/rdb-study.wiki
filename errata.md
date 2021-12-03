@@ -8,4 +8,4 @@
 
 ## 리포트 
 
-스터디가 완료되고 나면 정오표의 내용을 정리해서 출판수(bjpublic@bjpublic.co.kr)로 리포트 하자. 
+스터디가 완료되고 나면 정오표의 내용을 정리해서 출판사(bjpublic@bjpublic.co.kr)로 리포트 하자. 
