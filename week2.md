@@ -1,4 +1,4 @@
-## 후기
+## 진행 로그
 
 - [Wee1](https://github.com/8percent/rdb-study/issues/1)에서 제출한 과제에 대해서, 짝을 지어서 피드백 해주기 
 - 토론 
@@ -7,3 +7,7 @@
   - [RDB 는 언제 쓰고 NoSQL은 언제 쓰나요?](https://github.com/8percent/rdb-study/discussions/10)
   - [One to One 관계의 테이블을 분리해야 하는 이유는 무엇일까?](https://github.com/8percent/rdb-study/discussions/43)
   - [N:N 관계를 연결 테이블 없이 만든다면?](https://github.com/8percent/rdb-study/discussions/36)
+
+## 후기 
+
+- 제갈윤: 오늘처럼 토론식의 스터디를 처음 해봤는데 너무 재밌네요. 쭉 이런 방식으로 스터디를 진행해도 좋을 것 같아요~!
