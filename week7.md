@@ -1,0 +1,1 @@
+[설계 문서](https://docs.google.com/spreadsheets/d/1g2EnNCvqSj5HNHIaw2jY1mZAArBAzDb2fGld90swLJM/edit#gid=1267117592)
