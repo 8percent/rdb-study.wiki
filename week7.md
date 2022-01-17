@@ -7,6 +7,6 @@
 * 홍준식, 이우주, 김동현
   * [설계 문서](https://docs.google.com/spreadsheets/d/1F5KFV3cGui36-VKXjs28hTjBz4lj8mv25SsH-9rqWQU/edit?usp=sharing)
 
-  <a href="url"><img src="https://github.com/8percent/rdb-study/blob/0639ad945a9178f6d7d43cdc3d6d528a7796d2bb/images/week6_pizza.jpg" align="left" height="480"></a>
-  <a href="url"><img src="https://github.com/8percent/rdb-study/blob/0639ad945a9178f6d7d43cdc3d6d528a7796d2bb/images/week6_explain.jpg" align="left" height="480"></a>
-  <a href="url"><img src="https://github.com/8percent/rdb-study/blob/0639ad945a9178f6d7d43cdc3d6d528a7796d2bb/images/week6_final.jpg" align="left" height="480"></a>
+  <a href="url"><img src="https://github.com/8percent/rdb-study/blob/ccd16914da63cc793b981f67625dfa1787db94da/images/week6_pizza.jpg" align="left" height="480"></a>
+  <a href="url"><img src="https://github.com/8percent/rdb-study/blob/ccd16914da63cc793b981f67625dfa1787db94da/images/week6_explain.jpg" align="left" height="480"></a>
+  <a href="url"><img src="https://github.com/8percent/rdb-study/blob/ccd16914da63cc793b981f67625dfa1787db94da/images/week6_final.jpg" align="left" height="480"></a>
